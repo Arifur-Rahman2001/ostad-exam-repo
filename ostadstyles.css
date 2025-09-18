@@ -1,0 +1,355 @@
+
+body {
+    width: 1240px;
+    height: 4541px;
+    opacity: 1;
+    margin-left: 90px;
+    background: #FFFFFF;
+}
+
+
+/* Nav Styles */
+img {
+    width: 240px;
+    height: 49px;
+    top: 48px;
+    left: 135px;
+}
+.nav-bar {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    /* margin-left: 135px; */
+}
+nav ul li {
+    list-style: none;
+}
+nav ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #000000;
+}
+.nav-links1 {
+    width: 391px;
+    height: 29px;
+    top: 58px;
+    left: 489px;
+}
+.nav-li-login {
+    width: 53px;
+    height: 29px;
+    top: 58px;
+    left: 1117px;
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 28.5px;
+    letter-spacing: 0%;
+    color: #000000;
+}
+.btn-nav {
+    width: 119px;
+    height: 49px;
+    top: 48px;
+    left: 1186px;
+    border-radius: 10px;
+    opacity: 1;
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 28.5px;
+    letter-spacing: 0%;
+    color: white;
+    background-color: #ff6600;
+}
+
+/* Banner Styles */
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+}
+.banner-heading {
+    width: 653px;
+    height: 260px;
+    top: 211px;
+    left: 135px;
+    opacity: 1;
+    font-family: Poppins;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 70px;
+    line-height: 81px;
+    letter-spacing: 0%;
+    color: #0B1B35;
+}
+
+.banner-para {
+    width: 555px;
+    height: 62px;
+    top: 487px;
+    left: 135px;
+    opacity: 1;
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 22px;
+    line-height: 28.5px;
+    letter-spacing: 0%;
+    color: #000000;
+}
+.banner-btn {
+    width: 162px;
+    height: 49px;
+    top: 615px;
+    left: 135px;
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 28.5px;
+    letter-spacing: 0%;
+    border-radius: 5px;
+    color: #FFFFFF;
+    background-color: #FF6600;
+}
+
+.banner-img {
+    width: 707px;
+    height: 618.09px;
+    top: 123px;
+    left: 685.76px;
+    opacity: 1;
+}
+
+/* Our Vision & Goal */
+
+.vision {
+    width: 1170px;
+    height: 693px;
+    top: 823px;
+    left: 135px;
+    opacity: 1;
+}
+.vision-div {
+    /* text-align: center; */
+}
+.vision-title {
+    width: 84px;
+    height: 29px;
+    top: 823px;
+    left: 677px;
+    opacity: 1;
+    font-family: Abel;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 28.5px;
+    letter-spacing: 45%;
+    color: #8A898E;
+    text-align: center;
+}
+
+.vision-box {
+    box-shadow: 0px 5px 20px 0px rgba(0, 0, 0, .06);
+    width: 352px;
+    height: 508px;
+    top: 1008px;
+    left: 544px;
+    opacity: 1;
+    border: #00000009;
+    border-radius: 28px;
+    background-color: #FFFFFF;
+    box-shadow: 0px 2.77px 2.21px 0px #00000005;
+    box-shadow: 0px 6.65px 5.32px 0px #00000007;
+    box-shadow: 0px 12.52px 10.02px 0px #00000009;
+    box-shadow: 0px 22.34px 17.87px 0px #0000000B;
+    box-shadow: 0px 41.78px 33.42px 0px #0000000D;
+    box-shadow: 0px 100px 80px 0px #00000012;
+}
+.vision-para {
+    width: 407px;
+    height: 29px;
+    top: 871px;
+    left: 517px;
+    opacity: 1;
+    font-family: Abel;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 52px;
+    line-height: 28.5px;
+    letter-spacing: 0%;
+    color: #0B1B35;
+    text-align: center;
+}
+.vision-btn {
+    width: 162;
+    height: 49;
+    top: 1422px;
+    left: 230px;
+    opacity: 1;
+    border-radius: 10px;
+    background-color: #FF6600;
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 28.5px;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+.vision-container {
+    display: flex;
+    margin: 135px auto;
+    gap: 57px;
+}
+.vision-heading {
+    width: 178px;
+    height: 29px;
+    top: 1156px;
+    left: 631px;
+    opacity: 1;
+    font-family: Abel;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 36px;
+    line-height: 28.5px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #000000;
+}
+.vision-description {
+    width: 270px;
+    height: 187px;
+    top: 1217px;
+    left: 585px;
+    opacity: 1;
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 28.5px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #000000;
+}
+
+/* Many Blocks and Components start */
+
+.blocks {
+    width: 1170px;
+    height: 385.98px;
+    top: 1697.01px;
+    left: 135px;
+    opacity: 1;
+    display: flex;
+    gap: 50px;
+}
+.blocks-heading {
+    width: 323.26px;
+    height: 223.14px;
+    top: 1714.14px;
+    left: 135px;
+    opacity: 1;
+}
+.blocks-title {
+    width: 303.96px;
+    height: 77.20px;
+    opacity: 1;
+    top: 1714.14px;
+    left: 135px;
+    font-family: DM Sans;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 32px;
+    letter-spacing: 0px;
+    color: #1E0E62;
+}
+.blocks-para {
+    width: 322.05px;
+    height: 125.44px;
+    opacity: 1;
+    top: 1811.84px;
+    left: 136.21px;
+    font-family: DM Sans;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0px;
+    color: #15143966;
+}
+.blocks-btn {
+    width: 132.68px;
+    height: 48.28px;
+    opacity: 1;
+    top: 2009.41px;
+    left: 135px;
+}
+.blocks-btn-text {
+    width: 57px;
+    height: 22px;
+    opacity: 1;
+    top: 13px;
+    left: 38px;
+    font-family: DM Sans;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+    color: #1E0E62;
+}
+.bocks-img {
+    width: 687.52px;
+    height: 385.98px;
+    opacity: 1;
+    top: 1697.01px;
+    left: 617.47px;
+    border-radius: 10px;
+}
+
+/* start Meet & Team */
+.team {
+    
+}
+.team-heading {
+    width: 298px;
+    height: 29px;
+    opacity: 1;
+    top: 3101px;
+    left: 571px;
+    font-family: Abel;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 52px;
+    line-height: 28.5px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #0B1B35;
+}
+.team-img-1 {
+    width: 120px;
+    height: 120px;
+    opacity: 1;
+    top: 50px;
+    left: 125px;
+}
+.team-para-1 {
+    width: 107px;
+    height: 26px;
+    opacity: 1;
+    top: 247px;
+    left: 132px;
+    font-family: DM Sans;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 26px;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #15143966;
+}
